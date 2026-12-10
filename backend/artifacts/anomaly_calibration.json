@@ -1,0 +1,127 @@
+{
+  "calibration_available": true,
+  "calibrated_at": "2026-12-09T16:08:47.885357+00:00",
+  "checkpoint_name": "patchcore_trained.pt",
+  "checkpoint_sha256": "AF72CB69754A0468623868F036A081C317B1C083A5575E7D81E24301156856B0",
+  "calibration_dataset": "MIIC Anomaly_test (disjoint from 23,888 Anomaly_train normal images) [validation split only]",
+  "split_seed": 42,
+  "normal_validation_samples": 509,
+  "abnormal_validation_samples": 46,
+  "verified_input_size": [
+    512,
+    512
+  ],
+  "preprocessing": "Anomalib Resize((512, 512), bilinear, antialias=True) + ImageNet Normalize",
+  "scores_normalized": false,
+  "selected_threshold": 75.825722,
+  "threshold_selection_method": "Validation Precision-Recall Max-F1 (selected strictly on labeled 555-image validation split; 833-image test split kept untouched)",
+  "pixel_min": 50.833838,
+  "pixel_max": 79.26719,
+  "pixel_threshold_raw": 65.050514,
+  "score_distributions": {
+    "normal": {
+      "min": 59.5629,
+      "p5": 61.0037,
+      "median": 65.1033,
+      "mean": 67.583,
+      "std": 6.0047,
+      "p95": 77.9149,
+      "max": 83.6757
+    },
+    "abnormal": {
+      "min": 67.3262,
+      "p5": 68.4389,
+      "median": 76.1697,
+      "mean": 77.2848,
+      "std": 6.6969,
+      "p95": 89.2614,
+      "max": 94.3064
+    }
+  },
+  "validation_metrics": {
+    "image_auroc": 0.8515,
+    "image_aupr": 0.454,
+    "selected_operating_point": {
+      "threshold": 75.825722,
+      "accuracy": 0.8721,
+      "precision": 0.3457,
+      "recall": 0.6087,
+      "f1_score": 0.4409,
+      "false_positive_rate": 0.1041,
+      "false_negative_rate": 0.3913,
+      "confusion_matrix": {
+        "tp": 28,
+        "fp": 53,
+        "tn": 456,
+        "fn": 18
+      }
+    },
+    "pixel_auroc": 0.9935,
+    "pixel_aupr": 0.535,
+    "pixel_best_f1": 0.6123,
+    "pixel_best_iou": 0.4412,
+    "duration_sec": 519.35
+  },
+  "candidate_thresholds": {
+    "best_f1": {
+      "threshold": 75.825722,
+      "accuracy": 0.8721,
+      "precision": 0.3457,
+      "recall": 0.6087,
+      "f1_score": 0.4409,
+      "false_positive_rate": 0.1041,
+      "false_negative_rate": 0.3913,
+      "confusion_matrix": {
+        "tp": 28,
+        "fp": 53,
+        "tn": 456,
+        "fn": 18
+      }
+    },
+    "fpr_le_10pct": {
+      "threshold": 75.991463,
+      "accuracy": 0.8757,
+      "precision": 0.3425,
+      "recall": 0.5435,
+      "f1_score": 0.4202,
+      "false_positive_rate": 0.0943,
+      "false_negative_rate": 0.4565,
+      "confusion_matrix": {
+        "tp": 25,
+        "fp": 48,
+        "tn": 461,
+        "fn": 21
+      }
+    },
+    "fpr_le_5pct": {
+      "threshold": 78.023544,
+      "accuracy": 0.9063,
+      "precision": 0.425,
+      "recall": 0.3696,
+      "f1_score": 0.3953,
+      "false_positive_rate": 0.0452,
+      "false_negative_rate": 0.6304,
+      "confusion_matrix": {
+        "tp": 17,
+        "fp": 23,
+        "tn": 486,
+        "fn": 29
+      }
+    },
+    "youden_j": {
+      "threshold": 67.326202,
+      "accuracy": 0.6054,
+      "precision": 0.1736,
+      "recall": 1.0,
+      "f1_score": 0.2958,
+      "false_positive_rate": 0.4303,
+      "false_negative_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 46,
+        "fp": 219,
+        "tn": 290,
+        "fn": 0
+      }
+    }
+  }
+}

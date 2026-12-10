@@ -1,0 +1,40 @@
+{
+  "evaluated": true,
+  "architecture": "PatchCore (wide_resnet50_2)",
+  "model_version": "anomalib-trained-pt",
+  "evaluated_at": "2026-12-09T16:22:40.772525+00:00",
+  "dataset_split": "MIIC Anomaly_test (test split, untouched during calibration)",
+  "input_dimensions": [
+    3,
+    512,
+    512
+  ],
+  "test_samples_total": 833,
+  "normal_samples": 763,
+  "anomalous_samples": 70,
+  "ground_truth_masks_available": true,
+  "confusion_matrix": {
+    "tp": 48,
+    "fp": 73,
+    "tn": 690,
+    "fn": 22
+  },
+  "metrics": {
+    "image_auroc": 0.8971,
+    "image_average_precision": 0.6065,
+    "pixel_auroc": 0.9954,
+    "pixel_average_precision": 0.2976,
+    "pro_score": 0.9886,
+    "pixel_f1_at_calibrated_thr": 0.1407,
+    "pixel_iou_at_calibrated_thr": 0.0757,
+    "accuracy": 0.886,
+    "precision": 0.3967,
+    "recall": 0.6857,
+    "f1_score": 0.5026,
+    "false_positive_rate": 0.0957,
+    "false_negative_rate": 0.3143,
+    "calibrated_threshold": 75.8257
+  },
+  "mean_inference_time_ms": 856.65,
+  "note": "All image-level and pixel-level metrics computed from untouched test ground truth & masks."
+}
