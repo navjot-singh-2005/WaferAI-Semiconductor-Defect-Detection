@@ -141,10 +141,9 @@ DEFAULT_CONFIDENCE_THRESHOLD = 0.85
 # only used if user explicitly requests a normalized override.
 DEFAULT_ANOMALY_THRESHOLD: Optional[float] = None
 
-CORS_ORIGINS = [
-    "http://localhost:5173",
-    "http://127.0.0.1:5173",
-    "http://localhost:4173",
-    "http://127.0.0.1:4173",
-    "http://localhost:3000",
-]
+_ENV_CORS = os.getenv("WAFERAI_CORS_ORIGINS")
+CORS_ORIGINS = (
+    [origin.strip() for origin in _ENV_CORS.split(",") if origin.strip()]
+    if _ENV_CORS
+    else ["*"]
+)
