@@ -1,4 +1,14 @@
 
+---
+title: WaferAI Backend
+emoji: "\U0001F4CB"
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # WaferAI Backend (FastAPI + PyTorch + Grad-CAM + SQLite)
 
 ## Architecture
@@ -16,7 +26,7 @@
 
 ```bash
 cd backend
-uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+uvicorn app.main:app --host 0.0.0.0 --port 7860
 ```
 
 ## Inspecting Dataset & Training a Real Checkpoint
